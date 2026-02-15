@@ -3,6 +3,9 @@
   "type": "module",
   "version": "0.0.0-dev",
   "exports": "./build/index.js",
+  "bin": {
+    "uptask": "./entrypoints/run.ts"
+  },
   "sideEffects": false,
   "files": [
     "build"
@@ -24,7 +27,15 @@
     "type": "tsc --noEmit"
   },
   "devDependencies": {
+    "@types/picomatch": "^4.0.2",
     "vitest": "4.0.16",
     "vitest-polly": "1.4.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "fdir": "^6.5.0",
+    "picomatch": "^4.0.3",
+    "ts-morph": "^27.0.2",
+    "zod": "^4.3.6"
   }
 }

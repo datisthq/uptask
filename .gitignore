@@ -49,6 +49,9 @@ pids
 # React
 .react-router/
 
+# Worktrees
+.worktrees/
+
 # User
 .vim/
 .idea/
@@ -64,6 +67,7 @@ dist/
 .astro/
 /docs/content/docs/reference/
 .claude/settings.local.json
+.claude/plans/
 .serena/
 .mcp.json
 .env
