@@ -1,7 +1,7 @@
 {
   "name": "project",
   "type": "module",
-  "version": "0.4.0",
+  "version": "0.0.0-dev",
   "private": true,
   "engines": {
     "node": "^24.0.0",
@@ -15,7 +15,7 @@
     "install": "pnpm /:install/",
     "lint": "pnpm /:lint/",
     "publish": "pnpm /:publish/",
-    "setver": "pnpm /:setver/",
+    "setversion": "pnpm /:setversion/",
     "spec": "pnpm /:spec/",
     "start": "pnpm -F website start",
     "test": "pnpm lint && pnpm type && pnpm spec",
@@ -26,7 +26,7 @@
     "py:install": "uv --directory python run task install",
     "py:lint": "uv --directory python run task lint",
     "py:publish": "uv --directory python run task publish",
-    "py:setver": "uv --directory python run task setver",
+    "py:setversion": "uv --directory python run task setversion",
     "py:spec": "uv --directory python run task spec",
     "py:type": "uv --directory python run task type",
 
@@ -34,7 +34,7 @@
     "ts:format": "pnpm -r format",
     "ts:lint": "pnpm -r lint",
     "ts:publish": "pnpm -r publish",
-    "ts:setver": "pnpm -r setver",
+    "ts:setversion": "pnpm -r setversion",
     "ts:spec": "pnpm -r spec",
     "ts:type": "pnpm -r type"
   },

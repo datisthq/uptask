@@ -42,7 +42,7 @@ format = "ruff format"
 install = "uv sync"
 lint = "ruff check"
 publish = "uv publish 'build/*'"
-setver = "uv version"
+setversion = "uv version"
 spec = "pytest --cov --cov-report json"
 type = "ty check"
 
