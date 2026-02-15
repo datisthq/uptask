@@ -1,6 +1,6 @@
 export { parseFile } from "./actions/file.ts"
 export { createCommand, parseFunction } from "./actions/function.ts"
-export { findPaths } from "./actions/path.ts"
+export { searchPaths } from "./actions/path.ts"
 export { File } from "./models/file.ts"
 export { Function } from "./models/function.ts"
 export { Parameter, ParameterType } from "./models/parameter.ts"

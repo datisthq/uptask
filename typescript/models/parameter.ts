@@ -3,6 +3,7 @@ import { z } from "zod"
 /**
  * Supported parameter types mapped to CLI argument styles.
  */
+export type ParameterType = z.infer<typeof ParameterType>
 export const ParameterType = z.enum([
   "string",
   "number",
@@ -11,11 +12,11 @@ export const ParameterType = z.enum([
   "number[]",
   "object",
 ])
-export type ParameterType = z.infer<typeof ParameterType>
 
 /**
  * A function parameter mapped to a CLI argument.
  */
+export type Parameter = z.infer<typeof Parameter>
 export const Parameter = z.object({
   name: z.string(),
   type: ParameterType,
@@ -23,4 +24,3 @@ export const Parameter = z.object({
   default: z.unknown().optional(),
   description: z.string(),
 })
-export type Parameter = z.infer<typeof Parameter>

@@ -1,4 +1,5 @@
 import { Command } from "commander"
+import { helpConfiguration } from "../helpers/program.ts"
 import type { File } from "../models/file.ts"
 import type { Function } from "../models/function.ts"
 
@@ -71,7 +72,7 @@ export function parseFunction(
 
 /** Create a Commander command from a Function, wiring options to dynamic import and execution. */
 export function createCommand(file: File, func: Function): Command {
-  const cmd = new Command(func.name)
+  const cmd = new Command(func.name).configureHelp(helpConfiguration)
   if (func.description) cmd.description(func.description)
 
   for (const param of func.parameters) {
