@@ -1,21 +1,10 @@
-import { fdir } from "fdir"
-import picomatch from "picomatch"
 import { Project, SyntaxKind } from "ts-morph"
 import type { File } from "../models/file.ts"
 import type { Function } from "../models/function.ts"
 import type { Parameter, ParameterType } from "../models/parameter.ts"
 
-export function scanFiles(pattern = "@*.ts"): string[] {
-  const matcher = picomatch(pattern)
-  const paths = new fdir()
-    .withFullPaths()
-    .filter(path => matcher(path.split("/").pop() ?? ""))
-    .crawl(".")
-    .sync()
-  return paths.sort()
-}
-
-export function extractFile(path: string): File {
+/** Parse a TypeScript file and extract its exported functions with signatures. */
+export function parseFile(path: string): File {
   const project = new Project({ compilerOptions: { strict: true } })
   const sourceFile = project.addSourceFileAtPath(path)
   const functions: Function[] = []
