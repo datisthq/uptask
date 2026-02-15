@@ -2,13 +2,14 @@ import { Command } from "commander"
 import { parseFile } from "./actions/file.ts"
 import { createCommand } from "./actions/function.ts"
 import { findPaths } from "./actions/path.ts"
+import packageJson from "./package.json" with { type: "json" }
 
 /** Build a Commander program by discovering files and registering their functions as subcommands. */
 export function createProgram(pattern?: string): Command {
   const program = new Command()
     .name("uptask")
-    .description("Turn TypeScript functions into CLI commands")
-    .version("0.0.0-dev")
+    .description(packageJson.description)
+    .version(packageJson.version)
 
   const paths = findPaths(pattern)
   for (const path of paths) {

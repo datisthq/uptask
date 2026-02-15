@@ -1,7 +1,9 @@
 import { z } from "zod"
 import { Function } from "./function.ts"
 
-/** A discovered TypeScript source file with its exported functions. */
+/**
+ * A discovered TypeScript source file with its exported functions.
+ */
 export const File = z.object({
   path: z.string(),
   functions: z.array(Function),

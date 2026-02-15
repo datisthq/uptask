@@ -45,7 +45,7 @@ Working directory: `python`
 ### Docs
 
 - Add detailed docstrings only for public APIs and don't use them for files
-- Add brief docstrings for exporter functions and models (one line intention)
+- Add brief docstrings for exporter functions and models (explain what it does)
 - Don't write `#` comments in the code
 
 ## Typescript
@@ -79,5 +79,5 @@ Working directory: `typescript`
 ## Docs
 
 - Add Typedoc comments only for public APIs and don't add them for files or use @params directives
-- Add brief docstrings for exporter functions and models (one line intention)
+- Add brief docstrings for exporter functions and models (explain what it does)
 - Don't write `//` comments in the code

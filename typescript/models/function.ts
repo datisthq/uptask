@@ -1,7 +1,9 @@
 import { z } from "zod"
 import { Parameter } from "./parameter.ts"
 
-/** An exported function extracted from a source file. */
+/**
+ * An exported function extracted from a source file.
+ */
 export const Function = z.object({
   name: z.string(),
   description: z.string(),

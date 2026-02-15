@@ -2,7 +2,9 @@ import { Command } from "commander"
 import type { File } from "../models/file.ts"
 import type { Function } from "../models/function.ts"
 
-/** Match a command name from argv and parse its flags into typed values. */
+/**
+ * Match a command name from argv and parse its flags into typed values.
+ */
 export function parseFunction(
   funcs: Function[],
   argv: string[],

@@ -3,7 +3,9 @@ import type { File } from "../models/file.ts"
 import type { Function } from "../models/function.ts"
 import type { Parameter, ParameterType } from "../models/parameter.ts"
 
-/** Parse a TypeScript file and extract its exported functions with signatures. */
+/**
+ * Parse a TypeScript file and extract its exported functions with signatures.
+ */
 export function parseFile(path: string): File {
   const project = new Project({ compilerOptions: { strict: true } })
   const sourceFile = project.addSourceFileAtPath(path)

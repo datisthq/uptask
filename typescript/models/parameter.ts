@@ -1,6 +1,8 @@
 import { z } from "zod"
 
-/** Supported parameter types mapped to CLI argument styles. */
+/**
+ * Supported parameter types mapped to CLI argument styles.
+ */
 export const ParameterType = z.enum([
   "string",
   "number",
@@ -11,7 +13,9 @@ export const ParameterType = z.enum([
 ])
 export type ParameterType = z.infer<typeof ParameterType>
 
-/** A function parameter mapped to a CLI argument. */
+/**
+ * A function parameter mapped to a CLI argument.
+ */
 export const Parameter = z.object({
   name: z.string(),
   type: ParameterType,
