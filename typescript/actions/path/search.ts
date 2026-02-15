@@ -1,6 +1,6 @@
 import { fdir } from "fdir"
 import picomatch from "picomatch"
-import type { Path } from "../models/path.ts"
+import type { Path } from "../../models/path.ts"
 
 /**
  * Scan the filesystem for files matching a glob pattern.

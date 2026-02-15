@@ -1,6 +1,6 @@
 import path from "node:path"
 import { describe, expect, it } from "vitest"
-import { parseFile } from "./file.ts"
+import { parseFile } from "./parse.ts"
 
 const fixturesDir = path.resolve(import.meta.dirname, "fixtures")
 

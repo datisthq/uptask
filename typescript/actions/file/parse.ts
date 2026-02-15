@@ -1,7 +1,7 @@
 import { Project, SyntaxKind } from "ts-morph"
-import type { File } from "../models/file.ts"
-import type { Function } from "../models/function.ts"
-import type { Parameter, ParameterType } from "../models/parameter.ts"
+import type { File } from "../../models/file.ts"
+import type { Function } from "../../models/function.ts"
+import type { Parameter, ParameterType } from "../../models/parameter.ts"
 
 /**
  * Parse a TypeScript file and extract its exported functions with signatures.

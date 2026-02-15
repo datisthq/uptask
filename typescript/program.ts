@@ -1,11 +1,13 @@
 import { Command } from "commander"
-import { parseFile } from "./actions/file.ts"
-import { createCommand } from "./actions/function.ts"
-import { searchPaths } from "./actions/path.ts"
+import { createCommand } from "./actions/command/create.ts"
+import { parseFile } from "./actions/file/parse.ts"
+import { searchPaths } from "./actions/path/search.ts"
 import { helpConfiguration } from "./helpers/program.ts"
 import packageJson from "./package.json" with { type: "json" }
 
-/** Build a Commander program by discovering files and registering their functions as subcommands. */
+/**
+ * Build a Commander program by discovering files and registering their functions
+ **/
 export function createProgram(pattern?: string): Command {
   const program = new Command()
     .name("uptask")

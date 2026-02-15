@@ -1,8 +1,8 @@
 import path from "node:path"
 import { describe, expect, it } from "vitest"
-import { searchPaths } from "./path.ts"
+import { searchPaths } from "./search.ts"
 
-const fixturesDir = path.resolve(import.meta.dirname, "fixtures")
+const fixturesDir = path.resolve(import.meta.dirname, "../file/fixtures")
 
 describe("searchPaths", () => {
   it("should discover files matching default pattern", () => {
